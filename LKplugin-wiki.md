@@ -5,5 +5,11 @@ Download the latest release zip-file from [Releases](https://github.com/Lakris91
 
 After copying the folder make sure all your .ghuser-files are unblocked.
 
-Make sure you have MatLab installed, the plugin was developed on MatLab R2015b.
+### Additional Software needed:
+The plugin was developed on the software mentioned below and haven't been tested on other versions.
+* Rhinoceros 5 SR7
+* Grasshopper3D plugin for Rhinoceros (v.0.9.0076)
+* GHPython plugin for Grasshopper3D (v.0.6.0.3)
+* MatLab R2015b
 
+_Windows Only_
